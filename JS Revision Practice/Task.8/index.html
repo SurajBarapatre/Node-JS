@@ -11,19 +11,14 @@
     
 //Write a function that takes an array and counts how many positive numbers are present.
 
-function PositiveNumbers(arr) {
-
-    let count = 0;
-
-    for (let i = 0; i < arr.length; i++) 
+function PositiveNumbers(arr)
+{
+    return arr.filter(function(num)
     {
-        if (arr[i] > 0) 
-        {
-            count++;
-        }
-    }
-    return count;
+        return num > 0;
+    }   ).length;
 }
+
 let arr = [10, -5, 20, -15, 30, 0, 40];
 
 console.log("The Positive Numbers Count is = " + PositiveNumbers(arr));
