@@ -13,24 +13,17 @@
 
 function OddNumbers(arr)
 {
-    let odd = [];
-
-    for(let i = 0; i < arr.length; i++)
+    return arr.filter(function(num)
     {
-        if(arr[i] % 2 != 0)
-        {
-            odd.push(arr[i]);
-        }
-    }
-
-    return odd;
+        return num % 2 != 0;
+    });
 }
 
 let arr = [10, 15, 20, 25, 30, 35, 40];
 
-console.log("The Original Array is= ", arr);
+console.log("The Original Array is = ", arr);
 
-console.log("The Odd Numbers are= ", OddNumbers(arr));
+console.log("The Odd Numbers are = ", OddNumbers(arr));
 
     </script>
 </body>
