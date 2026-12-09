@@ -12,20 +12,16 @@
 
 function sumofArray(arr)
 {
-    let sum = 0;
-
-    for(let i = 0; i < arr.length; i++)
+    return arr.reduce(function(sum, num)
     {
-        sum = sum + arr[i];
-    }
-
-    return sum;
+        return sum + num;
+    });
 }
 
 let arr = [10, 20, 30, 40, 50];
 
 console.log("Sum of Array Elements = " + sumofArray(arr));
-
+        
     </script>
 </body>
 </html>
