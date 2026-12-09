@@ -13,17 +13,10 @@
 
 function EvenNumbers(arr)
 {
-    let even = [];
-
-    for(let i = 0; i < arr.length; i++)
+    return arr.filter(function(num)
     {
-        if(arr[i] % 2 == 0)
-        {
-            even.push(arr[i]);
-        }
-    }
-
-    return even;
+        return num % 2 == 0;
+    });
 }
 
 let arr = [10, 15, 20, 25, 30, 35, 40];
@@ -31,6 +24,7 @@ let arr = [10, 15, 20, 25, 30, 35, 40];
 console.log("The Original Array is = ", arr);
 
 console.log("The Even Numbers are = ", EvenNumbers(arr));
+        
     </script>
 </body>
 </html>
