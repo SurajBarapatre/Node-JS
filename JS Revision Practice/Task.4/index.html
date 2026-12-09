@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+// Write a function that takes an array and returns the average of all numbers.
+
+function Average(arr) {
+
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) 
+    {
+        sum += arr[i];
+    }
+    return sum / arr.length;
+}
+    let arr = [10, 20, 30, 40, 50];
+
+    console.log("The average of all numbers is = " + Average(arr));
+
+    </script>
+</body>
+</html>

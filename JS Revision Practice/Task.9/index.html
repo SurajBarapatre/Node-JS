@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//Write a function that takes an array and checks if a given element exists or not.
+
+function checkTheElement(arr, num)
+{
+    for(let i = 0; i < arr.length; i++)
+    {
+        if(arr[i] == num)
+        {
+            return "The Element is Found";
+        }
+    }
+
+    return "The Element is Not Found";
+}
+
+let arr = [10, 20, 30, 40, 50];
+
+console.log(checkTheElement(arr, 30));
+console.log(checkTheElement(arr, 60));
+
+    </script>
+</body>
+</html>

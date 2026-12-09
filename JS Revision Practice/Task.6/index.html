@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+//Write a function that takes an array and returns only even numbers in a new array.
+
+function EvenNumbers(arr)
+{
+    let even = [];
+
+    for(let i = 0; i < arr.length; i++)
+    {
+        if(arr[i] % 2 == 0)
+        {
+            even.push(arr[i]);
+        }
+    }
+
+    return even;
+}
+
+let arr = [10, 15, 20, 25, 30, 35, 40];
+
+console.log("The Original Array is = ", arr);
+
+console.log("The Even Numbers are = ", EvenNumbers(arr));
+    </script>
+</body>
+</html>

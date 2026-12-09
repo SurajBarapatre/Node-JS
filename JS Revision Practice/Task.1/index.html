@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+// Write a function that takes an array and returns the sum of all elements.
+
+function sumofArray(arr)
+{
+    let sum = 0;
+
+    for(let i = 0; i < arr.length; i++)
+    {
+        sum = sum + arr[i];
+    }
+
+    return sum;
+}
+
+let arr = [10, 20, 30, 40, 50];
+
+console.log("Sum of Array Elements = " + sumofArray(arr));
+
+    </script>
+</body>
+</html>
