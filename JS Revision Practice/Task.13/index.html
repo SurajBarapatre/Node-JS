@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <script>
+        
+//Write a function that takes an array and returns the product of all elements.
+
+function productOfArray(arr)
+{
+    return arr.reduce(function(product, num)
+    {
+        return product * num;
+    },  1);
+}
+
+let arr = [2, 3, 4, 5];
+
+console.log("The Product of All Elements is = " + productOfArray(arr));
+
+    </script>
+</body>
+</html>

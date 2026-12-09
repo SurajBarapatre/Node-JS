@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//Write a function that takes an array and returns a new array without duplicate values.
+
+function removeDuplicates(arr)
+{
+    return arr.filter(function(num, index)
+    {
+        return arr.indexOf(num) == index;
+    });
+}
+
+let arr = [10, 20, 30, 20, 40, 10, 50, 30];
+
+console.log("The Original Array is = ", arr);
+
+console.log("The New Array is = ", removeDuplicates(arr));
+
+    </script>
+</body>
+</html>
