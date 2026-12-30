@@ -1,0 +1,4 @@
+30/12/2026, 10:53:32 pm | Good Afternoon | Good Evening | GET | / | ::ffff:127.0.0.1
+30/12/2026, 10:54:27 pm | Good Afternoon | Good Evening | POST | /login | ::ffff:127.0.0.1
+30/12/2026, 10:55:03 pm | Good Afternoon | Good Evening | PUT | /update | ::ffff:127.0.0.1
+30/12/2026, 10:55:26 pm | Good Afternoon | Good Evening | DELETE | /delete | ::ffff:127.0.0.1
